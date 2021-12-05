@@ -4,7 +4,7 @@ Korean document
 ## Input
 
 <details>
-  <summary>💡 Input 기능</summary>
+  <summary><h4>💡 Input 기능</h4></summary>
   <ul>
     <li>
       멀티 플랫폼 (현재 윈도우만 지원. <del>pull좀 넣어줘요</del>)<br><br>
