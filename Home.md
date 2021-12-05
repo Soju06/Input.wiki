@@ -21,8 +21,8 @@ Korean document
 
 ## Document
 
-<h3><a href="https://github.com/Soju06/Input/wiki">⌨️ Keyboard Interface</a></h3>
-<h3><a href="https://github.com/Soju06/Input/wiki">🖱️ Mouse Interface</a></h3>
+<h3><a href="https://github.com/Soju06/Input/wiki/Keyboard-Interface">⌨️ Keyboard Interface</a></h3>
+<h3><a href="https://github.com/Soju06/Input/wiki/Mouse-Interface">🖱️ Mouse Interface</a></h3>
 
 ## Example
 
