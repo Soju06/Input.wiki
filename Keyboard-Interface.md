@@ -8,6 +8,9 @@
 
   ```cs
     using Input;
+    using Input.Platforms.Windows;
+    using System.Diagnostics;
+
 
     // 키보드 후커를 만듭니다.
     // 만약 지원하지 않는 플랫폼인 경우 NotSupportedException 예외가 발생할 수 있습니다.
@@ -52,6 +55,9 @@
 - 예제
 
   ```cs
+    using Input;
+    using System.Diagnostics;
+
     // 키보드 시뮬레이션를 만듭니다.
     // 만약 지원하지 않는 플랫폼인 경우 NotSupportedException 예외가 발생할 수 있습니다.
     var simulation = Inputs.Use<IKeyboardSimulation>();
