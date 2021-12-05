@@ -5,8 +5,8 @@
     <details>
       <summary>⌨️ Keyboard Interface</summary>
       <ul>
-        <li><a href="https://github.com/Soju06/Input/wiki">🪝 Keyboard Hook</a></li>
-        <li><a href="https://github.com/Soju06/Input/wiki">🔗 Keyboard Simulation</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Keyboard-Interface#inputikeyboardhook">🪝 Keyboard Hook</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Keyboard-Interface#inputikeyboardsimulation">🔗 Keyboard Simulation</a></li>
       </ul>
     </details>
   </li>
