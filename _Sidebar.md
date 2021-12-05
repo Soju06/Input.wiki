@@ -4,20 +4,20 @@
   <li>
     <details>
       <summary>⌨️ Keyboard Interface</summary>
+      <ul>
+        <li><a href="https://github.com/Soju06/Input/wiki">🪝 Keyboard Hook</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki">🔗 Keyboard Simulation</a></li>
+      </ul>
     </details>
-    <ul>
-      <li><a href="https://github.com/Soju06/Input/wiki">🪝 Keyboard Hook</a></li>
-      <li><a href="https://github.com/Soju06/Input/wiki">🔗 Keyboard Simulation</a></li>
-    </ul>
   </li>
   <li>
     <details>
       <summary>🖱️ Mouse Interface</summary>
+      <ul>
+        <li><a href="https://github.com/Soju06/Input/wiki">🪝 Mouse Hook</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki">🔗 Mouse Simulation</a></li>
+      </ul>
     </details>
-    <ul>
-      <li><a href="https://github.com/Soju06/Input/wiki">🪝 Mouse Hook</a></li>
-      <li><a href="https://github.com/Soju06/Input/wiki">🔗 Mouse Simulation</a></li>
-    </ul>
   </li>
 </ul>
 <h1>📚 API Example</h1>
@@ -25,18 +25,18 @@
   <li>
     <details>
       <summary>⌨️ Keyboard Example</summary>
+      <ul>
+        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Keyboard</a></li>
+      </ul>
     </details>
-    <ul>
-      <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Keyboard</a></li>
-    </ul>
   </li>
   <li>
     <details>
       <summary>🖱️ Mouse Example</summary>
+      <ul>
+        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro rec</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro simulation</a></li>
+      </ul>
     </details>
-    <ul>
-      <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro rec</a></li>
-      <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro simulation</a></li>
-    </ul>
   </li>
 </ul>
