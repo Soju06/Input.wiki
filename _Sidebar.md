@@ -14,8 +14,8 @@
     <details>
       <summary>🖱️ Mouse Interface</summary>
       <ul>
-        <li><a href="https://github.com/Soju06/Input/wiki">🪝 Mouse Hook</a></li>
-        <li><a href="https://github.com/Soju06/Input/wiki">🔗 Mouse Simulation</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Mouse-Interface#inputimousehook">🪝 Mouse Hook</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Mouse-Interface#inputimousesimulation">🔗 Mouse Simulation</a></li>
       </ul>
     </details>
   </li>
