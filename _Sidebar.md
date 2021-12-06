@@ -34,8 +34,8 @@
     <details>
       <summary>🖱️ Mouse Example</summary>
       <ul>
-        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro rec</a></li>
-        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Mouse macro simulation</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Mouse-Example#Hook">📄 Simple Mouse macro rec</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Mouse-Example#Simulation">📄 Simple Mouse macro simulation</a></li>
       </ul>
     </details>
   </li>
