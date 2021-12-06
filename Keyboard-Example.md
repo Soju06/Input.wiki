@@ -1,4 +1,3 @@
-# Keyboard Example
 키보드 예제
 
 ## Hook
