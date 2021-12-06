@@ -26,5 +26,5 @@ Korean document
 
 ## Example
 
-<h3><a href="https://github.com/Soju06/Input/wiki">⌨️ Keyboard Example</a></h3>
-<h3><a href="https://github.com/Soju06/Input/wiki">🖱️ Mouse Example</a></h3>
+<h3><a href="https://github.com/Soju06/Input/wiki/Keyboard-Example">⌨️ Keyboard Example</a></h3>
+<h3><a href="https://github.com/Soju06/Input/wiki/Mouse-Example">🖱️ Mouse Example</a></h3>
