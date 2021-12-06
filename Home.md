@@ -19,6 +19,13 @@ Korean document
 </details>
 <br><br>
 
+<h3><a href="https://github.com/Soju06/Input/wiki/Input-Test">🧪 Input.Test</a></h3>
+
+Input API을 친숙하게 사용할 수 있도록 GUI 테스트 툴 입니다.
+
+![input.test](https://user-images.githubusercontent.com/34199905/144855310-19bf0a38-c744-40e8-a84a-1d0d8645bd34.png)
+
+
 ## Document
 
 <h3><a href="https://github.com/Soju06/Input/wiki/Keyboard-Interface">⌨️ Keyboard Interface</a></h3>
