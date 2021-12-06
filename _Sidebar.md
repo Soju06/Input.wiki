@@ -26,7 +26,7 @@
     <details>
       <summary>⌨️ Keyboard Example</summary>
       <ul>
-        <li><a href="https://github.com/Soju06/Input/wiki">📄 Simple Keyboard</a></li>
+        <li><a href="https://github.com/Soju06/Input/wiki/Keyboard/Example#Simulation">📄 Simple Keyboard Simulation</a></li>
       </ul>
     </details>
   </li>
