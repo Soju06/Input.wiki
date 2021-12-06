@@ -17,7 +17,7 @@ Korean document
     </li>
   </ul>
 </details>
-<br><br>
+<br>
 
 <h3><a href="https://github.com/Soju06/Input/wiki/Input-Test">🧪 Input.Test</a></h3>
 
