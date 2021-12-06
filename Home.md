@@ -1,7 +1,7 @@
 # Welcome to the Input wiki!
 Korean document
 
-## Input
+## ⌨️ Input
 
 <details>
   <summary>💡 Input 기능</summary>
