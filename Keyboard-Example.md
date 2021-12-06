@@ -54,4 +54,4 @@
     simulation.KeyUp(InputKeys.LeftShift);
   ```
 
-  원본 예제는 [여기](https://github.com/Soju06/Input/blob/main/Input.Example/SimpleKeyboardSimulation.cs)에서 확인할 수 있습니다.
+  원본 예제는 [여기](https://github.com/Soju06/Input/blob/main/src/Input.Example/SimpleKeyboardSimulation.cs)에서 확인할 수 있습니다.
