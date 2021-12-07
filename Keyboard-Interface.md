@@ -19,6 +19,9 @@
     // 네이티브 오류를 디버그 출력 창에서 확인할 수 있습니다.
     hook.Debug = true;
 
+    // 키보드 모델입니다.
+    var model = hook.KeyboardModel;
+
     // 키보드가 눌렸을때 발생합니다.
     model.KeyDown += (sender, key, state) => {
     // Console은 쓰기 지연이 발생하므로 추천하지 않습니다.
@@ -36,9 +39,6 @@
         // 반환 값이 false이면 입력을 무시합니다.
         return true;
     };
-
-    // 키보드 모델입니다.
-    var model = hook.KeyboardModel;
     
     // 후킹을 시작합니다.
     hook.HookStart();
