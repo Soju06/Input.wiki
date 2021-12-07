@@ -42,6 +42,14 @@
     
     // 후킹을 시작합니다.
     hook.HookStart();
+
+    // 플랫폼이 윈도우인 경우 윈도우 메시지를 펌프해야합니다.
+    if (Platform.IsWindows) {
+        while (WindowsMessagePump.Pumping()) {
+            Debug.WriteLine("message pump");
+        }
+    }
+
   ```
   
   원본 예제는 [여기](https://github.com/Soju06/Input/blob/main/src/Input.Example/KeyboardHooking.cs)에서 확인할 수 있습니다.
